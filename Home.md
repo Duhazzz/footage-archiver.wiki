@@ -13,6 +13,10 @@
 7. В случае недорендера должен сработать тот же алгоритм что и с "RGB".
 8. Когда все файлы будут просчитаны вы в последний раз запустите скрипт. Все футажи в прекомпозах заменятся на отрендеренные файлы.
 
+### Есть функционал который бы я хотел поменять, но мне не хватает знаний:
+1. Запомнить путь до папки для рендера и спрашивать его только один раз в рамках одного проекта.
+2. Что-то ещё хотел изменить, но забыл что, потом допишу.
+
 ### What is this script for?
 Script to reduce the weight of the project. You run it and it recalculates all the footage in mpegs (or another format familiar to the user).
 The script drives all the footage into precomps with the replacement of the original. Footages with alpha are also taken into account for them, two mpeg are created, one mpeg is original, the second is black and white (rendering alpha). If there were problems during the rendering process (for example, the computer crashed), the script will check the lists of compositions and rendered files at startup and send the missing files to the queue. After everything has been calculated and replaced, you can collect the project.
@@ -27,3 +31,7 @@ In total, I was able to shrink my project from 250 GB to 10 GB.
 6. If all RGB files are miscalculated, files with "alpha_" will be sent to the queue. Here the user must set the render to calculate the alpha.
 7. In the case of under-rendering, the same algorithm should work as with "RGB".
 8. When all files are calculated, you will run the script for the last time. All footage in precomposites will be replaced with rendered files.
+
+### There is a functionality that I would like to change, but I do not have enough knowledge:
+1. Remember the path to the render folder and ask for it only once within one project.
+2. I wanted to change something else, but I forgot what, I'll add it later.
