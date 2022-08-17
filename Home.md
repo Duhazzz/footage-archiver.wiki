@@ -13,6 +13,8 @@
 7. В случае недорендера должен сработать тот же алгоритм что и с "RGB".
 8. Когда все файлы будут просчитаны вы в последний раз запустите скрипт. Все футажи в прекомпозах заменятся на отрендеренные файлы.
 
+Чем больше футажей в проекте тем сильнее подвисает Ае в процессе работы с файлами.
+
 ### Есть функционал который бы я хотел поменять, но мне не хватает знаний:
 1. Запомнить путь до папки для рендера и спрашивать его только один раз в рамках одного проекта.
 2. Что-то ещё хотел изменить, но забыл что, потом допишу.
@@ -31,6 +33,8 @@ In total, I was able to shrink my project from 250 GB to 10 GB.
 6. If all RGB files are miscalculated, files with "alpha_" will be sent to the queue. Here the user must set the render to calculate the alpha.
 7. In the case of under-rendering, the same algorithm should work as with "RGB".
 8. When all files are calculated, you will run the script for the last time. All footage in precomposites will be replaced with rendered files.
+
+The more footages in the project, the more Ae freezes while working with files.
 
 ### There is a functionality that I would like to change, but I do not have enough knowledge:
 1. Remember the path to the render folder and ask for it only once within one project.
